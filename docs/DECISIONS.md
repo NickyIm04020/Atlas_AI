@@ -26,14 +26,14 @@ non-generic visual identity.
 
 ## Hero visual: SVG/CSS orbit, not WebGL globe
 
-The spec calls for "an interactive globe or travel visuals." A full WebGL
-globe (e.g. `react-globe.gl`, three.js) was judged disproportionate for
-Phase 1 — it adds a heavy dependency and render cost for a marketing hero
-that will likely be revisited once the product surface (interview, agents)
-exists. Instead, the hero uses a Framer Motion–animated SVG orbit (rotating
-rings, orbiting icons for flights/hotels/food/weather around a glowing core)
-that reads as premium and "alive" at a fraction of the cost. Revisit if a
-literal 3D globe becomes a priority.
+An interactive globe was on the table for the landing hero. A full WebGL
+globe (e.g. `react-globe.gl`, three.js) was judged disproportionate at this
+stage — it adds a heavy dependency and render cost for a marketing hero that
+will likely get revisited once the rest of the product surface (interview,
+agents) has settled. Instead, the hero uses a Framer Motion–animated SVG
+orbit (rotating rings, orbiting icons for flights/hotels/food/weather around
+a glowing core) that reads as premium and "alive" at a fraction of the
+cost. Worth revisiting if a literal 3D globe becomes a priority.
 
 ## Dark mode default
 
@@ -42,21 +42,14 @@ default theme (`next-themes` `defaultTheme="dark"`). `enableSystem` is also
 on, and a manual toggle is always available in the navbar. Light mode is
 fully implemented and equally polished, not an afterthought.
 
-## Git installed mid-session
+## Gemini for the AI layer
 
-No git was present in the environment at project start. Installed via
-`winget install Git.Git` with explicit product-owner approval before
-initializing the repository.
-
-## Gemini over Claude for the AI layer
-
-Phase 2 originally planned Claude as the default provider. The product
-owner explicitly asked to switch to Gemini and supplied a Gemini API key, so
 `src/lib/gemini.ts` wraps the Gemini REST API (`gemini-2.5-flash`,
-structured-JSON responses via `responseSchema`) instead. The interface is
+structured-JSON responses via `responseSchema`). The interface is
 provider-agnostic at the call site (`src/app/api/chat/route.ts` exposes
-`mode: "interview" | "edit"` and returns typed JSON) — swapping back to
-Claude or another provider later only touches `lib/gemini.ts`.
+`mode: "interview" | "edit"` and returns typed JSON), so swapping in a
+different provider later only touches `lib/gemini.ts` — nothing that calls
+`/api/chat` needs to change.
 
 ## Real Mapbox integration, not a mock
 

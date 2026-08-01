@@ -11,10 +11,9 @@
   — swapping in real persistence later means replacing the store's
   `persist` config with API calls, not redesigning the state shape.
 - **Package manager**: npm.
-- **Version control**: git, local only, no remote configured. Commits
-  happen after each verified milestone.
-- **Public URL sharing**: no tunnel tool (ngrok/cloudflared) assumed
-  available — each milestone is verified via the local dev server URL.
+- **Version control**: git, local only, no remote configured yet.
+- **Public URL sharing**: no tunnel tool (ngrok/cloudflared) in the loop —
+  everything is verified against the local dev server URL.
 - **Data**: flights, hotels, restaurants, weather, community insights,
   safety/visa advisories, and packing lists are all mocked (realistic,
   simulated-delay service modules) — see
