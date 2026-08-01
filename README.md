@@ -50,18 +50,18 @@ hotels, add or delete anything, and the budget recalculates live.
 
 ## Tech Stack
 
-| Layer        | Choice                                                 |
-| ------------ | ------------------------------------------------------- |
-| Framework    | Next.js 16 (App Router), TypeScript                        |
-| Styling      | Tailwind CSS v4 (CSS-first config)                            |
-| Components   | shadcn/ui on Base UI                                              |
-| Motion       | Framer Motion, globally reduced-motion-aware                       |
-| State        | Zustand, persisted to localStorage                                  |
-| Drag & drop  | @dnd-kit                                                              |
-| Maps         | Mapbox GL (real tiles + geocoding), lazy-loaded                       |
-| AI           | Google Gemini (`gemini-2.5-flash`), server-only                        |
-| Validation   | zod                                                                      |
-| Icons        | lucide-react                                                             |
+| Layer       | Choice                                              |
+| ----------- | ---------------------------------------------------- |
+| Framework   | Next.js 16 (App Router), TypeScript                  |
+| Styling     | Tailwind CSS v4 (CSS-first config)                   |
+| Components  | shadcn/ui on Base UI                                 |
+| Motion      | Framer Motion, globally reduced-motion-aware         |
+| State       | Zustand, persisted to localStorage                   |
+| Drag & drop | @dnd-kit                                             |
+| Maps        | Mapbox GL (real tiles + geocoding), lazy-loaded      |
+| AI          | Google Gemini (`gemini-2.5-flash`), server-only      |
+| Validation  | zod                                                  |
+| Icons       | lucide-react                                         |
 
 ## Architecture
 
@@ -155,14 +155,14 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000).
 
-| Command             | What it does                  |
-| -------------------- | ------------------------------- |
-| `npm run dev`        | Start the dev server (Turbopack)   |
-| `npm run build`       | Production build                     |
-| `npm run start`        | Serve the production build             |
-| `npm run lint`          | ESLint                                   |
-| `npm run typecheck`     | `tsc --noEmit`                             |
-| `npm run format`         | Prettier (writes)                            |
+| Command             | What it does                     |
+| ------------------- | --------------------------------- |
+| `npm run dev`       | Start the dev server (Turbopack) |
+| `npm run build`     | Production build                 |
+| `npm run start`     | Serve the production build       |
+| `npm run lint`      | ESLint                           |
+| `npm run typecheck` | `tsc --noEmit`                   |
+| `npm run format`    | Prettier (writes)                |
 
 ## Production Build
 
