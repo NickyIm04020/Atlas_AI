@@ -44,7 +44,7 @@ export function FaqSection() {
               <button
                 type="button"
                 onClick={() => setOpen(isOpen ? null : i)}
-                className="flex w-full items-center justify-between gap-4 py-5 text-left"
+                className="focus-ring flex w-full items-center justify-between gap-4 rounded-md py-5 text-left"
                 aria-expanded={isOpen}
               >
                 <span className="text-sm font-medium sm:text-base">

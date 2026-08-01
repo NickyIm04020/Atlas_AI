@@ -1,6 +1,7 @@
 # API Routes
 
-Next.js Route Handlers for server-side work (AI agent orchestration, calling
-external services, Supabase-backed endpoints). Empty in Phase 1 — the landing
-page needs no backend. The AI interview and research pipeline in later phases
-will add routes here (e.g. `chat/route.ts`, `plan/route.ts`).
+- `chat/route.ts` — server-only Gemini proxy. `mode: "interview"` drives the
+  AI interview (adaptive question, extracted preferences, ready-to-generate
+  signal); `mode: "edit"` interprets free-form dashboard chat into structured
+  `EditOperation`s the client applies deterministically. Keeps `GEMINI_API_KEY`
+  off the client.

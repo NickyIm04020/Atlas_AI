@@ -38,9 +38,11 @@ non-negotiable across every phase.
 - Guaranteed-accurate live pricing (early phases use mocked data behind real
   service interfaces — see [FUTURE_INTEGRATIONS.md](./FUTURE_INTEGRATIONS.md)).
 
-## Phase 1 scope
+## Current status
 
-Project setup, scalable folder architecture, theme system (light/dark,
-design tokens), navigation, and a premium landing page that communicates the
-product vision. No AI, no backend, no persistence yet — see
+Flows 1–4 are fully built and functional end to end: landing → AI interview
+(real Gemini) → research dashboard (live agent pipeline) → editable trip
+dashboard (drag-and-drop, hotel switching, real Mapbox map, save, export).
+Flow 5 (conversational editing) has its AI endpoint built (`mode: "edit"`
+in `/api/chat`) but isn't wired into the dashboard UI yet. See
 [ROADMAP.md](./ROADMAP.md) for what's next.

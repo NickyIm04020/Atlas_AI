@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Link from "next/link";
 import { AnimatePresence, motion } from "framer-motion";
 import { ArrowUp, Sparkles } from "lucide-react";
 
@@ -22,7 +23,10 @@ export function HeroChatTeaser() {
   }, []);
 
   return (
-    <div className="glass-light mx-auto flex w-full max-w-xl items-center gap-3 rounded-2xl p-2 pl-4 shadow-xl shadow-black/[0.04]">
+    <Link
+      href="/interview"
+      className="focus-ring glass-light mx-auto flex w-full max-w-xl items-center gap-3 rounded-2xl p-2 pl-4 shadow-xl shadow-black/[0.04] transition-transform hover:scale-[1.01] active:scale-[0.99]"
+    >
       <Sparkles className="text-brand size-4 shrink-0" strokeWidth={2} />
       <div className="relative h-5 flex-1 overflow-hidden text-left">
         <AnimatePresence mode="wait">
@@ -38,13 +42,12 @@ export function HeroChatTeaser() {
           </motion.span>
         </AnimatePresence>
       </div>
-      <button
-        type="button"
+      <span
         aria-label="Start planning"
-        className="bg-primary text-primary-foreground flex size-9 shrink-0 items-center justify-center rounded-xl transition-transform hover:scale-105 active:scale-95"
+        className="bg-primary text-primary-foreground flex size-9 shrink-0 items-center justify-center rounded-xl transition-transform hover:scale-105"
       >
         <ArrowUp className="size-4" />
-      </button>
-    </div>
+      </span>
+    </Link>
   );
 }

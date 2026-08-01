@@ -138,6 +138,7 @@
   }
   html {
     @apply font-sans;
+    scroll-padding-top: 4.5rem;
   }
   h1,
   h2,
@@ -157,6 +158,9 @@
   .text-balance {
     text-wrap: balance;
   }
+  .focus-ring {
+    @apply focus-visible:ring-ring focus-visible:ring-offset-background outline-none focus-visible:ring-2 focus-visible:ring-offset-2;
+  }
 }
 
 .bg-radial-fade {
@@ -165,4 +169,35 @@
     color-mix(in oklch, var(--brand) 22%, transparent),
     transparent 70%
   );
+}
+
+/* Framer Motion components already respect the OS setting via MotionConfig
+   (see components/providers). This covers everything else — Tailwind's
+   animate-spin/animate-ping utilities and plain CSS transitions. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Budget chart categorical palette — dataviz-skill validated default (adjacent
+   pairs, slots 1-5), swapped in as-is since it already clears the CVD gates. */
+.budget-chart {
+  --budget-1: #2a78d6;
+  --budget-2: #eb6834;
+  --budget-3: #1baf7a;
+  --budget-4: #eda100;
+  --budget-5: #e87ba4;
+}
+.dark .budget-chart {
+  --budget-1: #3987e5;
+  --budget-2: #d95926;
+  --budget-3: #199e70;
+  --budget-4: #c98500;
+  --budget-5: #d55181;
 }

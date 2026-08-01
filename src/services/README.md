@@ -1,13 +1,15 @@
 # Services
 
-Data access layer between agents/features and the outside world (flights, hotels,
-maps, weather, places, events, community insights, AI providers).
+Typed data-access layer. Each file is a small module behind a plain async
+function interface — swapping a mock for a live provider later means
+reimplementing the same function signature, no caller changes.
 
-Every integration is implemented as a small class or module behind a typed
-interface, e.g. `FlightService`, `HotelService`, `WeatherService`. In early
-phases these return realistic mocked data; swapping in a live provider (Amadeus,
-Booking, OpenWeather, Google Places, Anthropic, etc.) later means implementing
-the same interface — no UI or agent code should need to change.
+- `maps-service.ts` — **real** Mapbox geocoding (public token, safe client-side).
+- `flight-service.ts`, `hotel-service.ts`, `restaurant-service.ts`,
+  `weather-service.ts`, `reddit-service.ts`, `advisory-service.ts`,
+  `budget-service.ts`, `planner-service.ts` — realistic mocked data with a
+  simulated network delay, ready to be swapped for Amadeus/Booking/
+  OpenWeather/Reddit/etc.
 
-No business logic belongs in UI components — components call features, features
-call services.
+`src/app/api/chat/route.ts` wraps the one other real integration (Gemini) —
+kept server-side since it needs a secret key.

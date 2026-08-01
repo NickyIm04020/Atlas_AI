@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { motion } from "framer-motion";
 import { Menu, ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -48,7 +49,12 @@ export function Navbar() {
 
         <div className="hidden items-center gap-2 md:flex">
           <ThemeToggle />
-          <Button size="sm" className="group rounded-full">
+          <Button
+            render={<Link href="/interview" />}
+            nativeButton={false}
+            size="sm"
+            className="group rounded-full"
+          >
             Start planning
             <ArrowRight className="size-3.5 transition-transform group-hover:translate-x-0.5" />
           </Button>
@@ -85,7 +91,13 @@ export function Navbar() {
                     {link.label}
                   </a>
                 ))}
-                <Button className="mt-3 rounded-full">Start planning</Button>
+                <Button
+                  render={<Link href="/interview" />}
+                  nativeButton={false}
+                  className="mt-3 rounded-full"
+                >
+                  Start planning
+                </Button>
               </nav>
             </SheetContent>
           </Sheet>

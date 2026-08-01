@@ -1,7 +1,5 @@
 /**
- * Core trip-planning types shared across the app. Defined ahead of the
- * features that consume them (AI interview, agents, dashboards) so those
- * phases build against a stable contract instead of ad-hoc shapes.
+ * Core trip-planning types shared across the app.
  */
 
 export type LuxuryLevel = "budget" | "mid-range" | "luxury";
@@ -24,6 +22,14 @@ export interface TripPreferences {
   wantsNightlife?: boolean;
   wantsHiddenGems?: boolean;
 }
+
+/** Fields required before the interview is allowed to generate a trip. */
+export const REQUIRED_PREFERENCE_FIELDS = [
+  "destination",
+  "travelers",
+  "budgetUsd",
+  "luxuryLevel",
+] as const;
 
 export type AgentKind =
   | "planner"

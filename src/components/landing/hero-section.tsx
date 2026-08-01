@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { motion } from "framer-motion";
 import { ArrowRight, PlayCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -80,7 +81,12 @@ export function HeroSection() {
           variants={fadeUp}
           className="mt-6 flex flex-col items-center gap-3 sm:flex-row"
         >
-          <Button size="lg" className="group rounded-full px-6">
+          <Button
+            render={<Link href="/interview" />}
+            nativeButton={false}
+            size="lg"
+            className="group rounded-full px-6"
+          >
             Start planning
             <ArrowRight className="size-4 transition-transform group-hover:translate-x-0.5" />
           </Button>

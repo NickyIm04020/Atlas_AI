@@ -2,15 +2,19 @@
 
 - [x] **Phase 1 — Foundation**: project setup, folder architecture, theme
       system, navigation, premium landing page.
-- [ ] **Phase 2 — AI Interview**: conversational chat interface, adaptive
-      questioning, state management, entrance/turn animations.
-- [ ] **Phase 3 — Research Dashboard**: animated research progress UI, mock
-      research services, first pass at the agent pipeline.
-- [ ] **Phase 4 — Itinerary Dashboard**: timeline, daily plan, budget
-      breakdown, maps, trip summary — fully editable.
-- [ ] **Phase 5 — Conversational Editing & Polish**: dynamic replanning via
-      chat, performance pass, accessibility pass, final polish.
+- [x] **Phase 2 — Fully functional core loop**: AI interview (real Gemini),
+      research dashboard (live agent pipeline), editable trip dashboard
+      (drag-and-drop, hotel/activity editing, real Mapbox map, save,
+      export). No dead ends — every page in the primary flow works.
+- [ ] **Phase 3 — Saved trips, settings, profile**: browse/reopen saved
+      trips by id, unit/currency preferences, share links.
+- [ ] **Phase 4 — Conversational dashboard editing**: wire the already-built
+      `mode: "edit"` API into a dashboard chat panel so "I don't like
+      museums" / "cheaper hotel" / "move everything to evening" apply live.
+- [ ] **Phase 5 — Real integrations**: replace mocked flights/hotels/
+      restaurants/weather/community-insights services with live providers
+      (see FUTURE_INTEGRATIONS.md), add Supabase-backed persistence and
+      auth so trips survive across devices, not just localStorage.
 
-Each phase stops for review and approval before the next begins (see the
-project's development workflow). Commits are made after each phase is
-verified working.
+Each phase stops for review and approval before the next begins. Commits
+are made after each phase is verified working.

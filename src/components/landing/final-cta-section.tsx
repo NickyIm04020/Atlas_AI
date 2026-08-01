@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -22,7 +23,12 @@ export function FinalCtaSection() {
           Tell Atlas where you want to go — it&apos;ll handle flights, hotels,
           restaurants, routes, and everything in between.
         </p>
-        <Button size="lg" className="group relative mt-8 rounded-full px-7">
+        <Button
+          render={<Link href="/interview" />}
+          nativeButton={false}
+          size="lg"
+          className="group relative mt-8 rounded-full px-7"
+        >
           Start planning
           <ArrowRight className="size-4 transition-transform group-hover:translate-x-0.5" />
         </Button>
