@@ -33,26 +33,29 @@ export function FaqSection() {
   const [open, setOpen] = useState<number | null>(0);
 
   return (
-    <section id="faq" className="px-6 py-24 sm:py-32">
+    <section
+      id="faq"
+      className="px-6 py-20 sm:py-28 lg:px-8 lg:py-32 xl:py-36"
+    >
       <SectionHeading eyebrow="FAQ" title="Good to know" />
 
-      <div className="divide-border/60 border-border/60 bg-card mx-auto mt-12 max-w-2xl divide-y rounded-2xl border">
+      <div className="divide-border/60 border-border/60 bg-card mx-auto mt-12 max-w-2xl divide-y rounded-2xl border lg:mt-16 lg:max-w-3xl lg:rounded-3xl">
         {FAQS.map((faq, i) => {
           const isOpen = open === i;
           return (
-            <div key={faq.question} className="px-6">
+            <div key={faq.question} className="px-6 lg:px-8">
               <button
                 type="button"
                 onClick={() => setOpen(isOpen ? null : i)}
-                className="focus-ring flex w-full items-center justify-between gap-4 rounded-md py-5 text-left"
+                className="focus-ring flex w-full items-center justify-between gap-4 rounded-md py-5 text-left lg:py-6"
                 aria-expanded={isOpen}
               >
-                <span className="text-sm font-medium sm:text-base">
+                <span className="text-sm font-medium sm:text-base lg:text-lg">
                   {faq.question}
                 </span>
                 <Plus
                   className={cn(
-                    "text-muted-foreground size-4 shrink-0 transition-transform duration-300",
+                    "text-muted-foreground size-4 shrink-0 transition-transform duration-300 lg:size-5",
                     isOpen && "rotate-45",
                   )}
                 />
@@ -66,7 +69,7 @@ export function FaqSection() {
                     transition={{ duration: 0.3, ease: "easeInOut" }}
                     className="overflow-hidden"
                   >
-                    <p className="text-muted-foreground pb-5 text-sm">
+                    <p className="text-muted-foreground pb-5 text-sm lg:pb-6 lg:text-base">
                       {faq.answer}
                     </p>
                   </motion.div>

@@ -45,22 +45,22 @@ export default function ResearchPage() {
   );
 
   return (
-    <div className="mx-auto w-full max-w-5xl flex-1 px-6 py-10">
-      <div className="mx-auto max-w-xl text-center">
-        <span className="text-brand text-xs font-medium tracking-widest uppercase">
+    <div className="mx-auto w-full max-w-5xl flex-1 px-6 py-10 lg:max-w-6xl lg:px-8 lg:py-14 xl:max-w-7xl">
+      <div className="mx-auto max-w-xl text-center lg:max-w-2xl">
+        <span className="text-brand text-xs font-medium tracking-widest uppercase lg:text-sm">
           Researching
         </span>
-        <h1 className="font-display mt-2 text-3xl font-medium tracking-tight sm:text-4xl">
+        <h1 className="font-display mt-2 text-3xl font-medium tracking-tight sm:text-4xl lg:mt-3 lg:text-5xl">
           Planning your trip to {preferences.destination}
         </h1>
-        <p className="text-muted-foreground mt-3 text-sm">
+        <p className="text-muted-foreground mt-3 text-sm lg:mt-4 lg:text-base">
           Atlas is running {agents.length} research agents in parallel — this
           usually takes under a minute.
         </p>
       </div>
 
-      <div className="mx-auto mt-8 max-w-md">
-        <div className="text-muted-foreground flex items-center justify-between text-xs">
+      <div className="mx-auto mt-8 max-w-md lg:mt-10 lg:max-w-lg">
+        <div className="text-muted-foreground flex items-center justify-between text-xs lg:text-sm">
           <span>Overall progress</span>
           <span>{overallPct}%</span>
         </div>
@@ -88,7 +88,7 @@ export default function ResearchPage() {
         </div>
       )}
 
-      <div className="mx-auto mt-10 grid max-w-4xl gap-3 sm:grid-cols-2 lg:grid-cols-3">
+      <div className="mx-auto mt-10 grid max-w-4xl gap-3 sm:grid-cols-2 lg:mt-12 lg:max-w-5xl lg:grid-cols-3 lg:gap-4 xl:max-w-6xl xl:grid-cols-4">
         {agents.map((agent) => (
           <AgentCard key={agent.id} agent={agent} />
         ))}

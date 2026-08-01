@@ -25,10 +25,10 @@ export function HeroChatTeaser() {
   return (
     <Link
       href="/interview"
-      className="focus-ring glass-light mx-auto flex w-full max-w-xl items-center gap-3 rounded-2xl p-2 pl-4 shadow-xl shadow-black/[0.04] transition-transform hover:scale-[1.01] active:scale-[0.99]"
+      className="focus-ring glass-light mx-auto flex w-full items-center gap-3 rounded-2xl p-2 pl-4 shadow-xl shadow-black/[0.04] transition-transform hover:scale-[1.01] active:scale-[0.99] lg:gap-4 lg:rounded-3xl lg:p-2.5 lg:pl-6"
     >
-      <Sparkles className="text-brand size-4 shrink-0" strokeWidth={2} />
-      <div className="relative h-5 flex-1 overflow-hidden text-left">
+      <Sparkles className="text-brand size-4 shrink-0 lg:size-5" strokeWidth={2} />
+      <div className="relative h-5 flex-1 overflow-hidden text-left lg:h-6">
         <AnimatePresence mode="wait">
           <motion.span
             key={index}
@@ -36,7 +36,7 @@ export function HeroChatTeaser() {
             animate={{ y: 0, opacity: 1 }}
             exit={{ y: -14, opacity: 0 }}
             transition={{ duration: 0.4, ease: "easeOut" }}
-            className="text-muted-foreground absolute inset-0 truncate text-sm"
+            className="text-muted-foreground absolute inset-0 truncate text-sm lg:text-base"
           >
             {PROMPTS[index]}
           </motion.span>
@@ -44,9 +44,9 @@ export function HeroChatTeaser() {
       </div>
       <span
         aria-label="Start planning"
-        className="bg-primary text-primary-foreground flex size-9 shrink-0 items-center justify-center rounded-xl transition-transform hover:scale-105"
+        className="bg-primary text-primary-foreground flex size-9 shrink-0 items-center justify-center rounded-xl transition-transform hover:scale-105 lg:size-10"
       >
-        <ArrowUp className="size-4" />
+        <ArrowUp className="size-4 lg:size-[18px]" />
       </span>
     </Link>
   );

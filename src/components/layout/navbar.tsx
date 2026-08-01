@@ -24,10 +24,10 @@ export function Navbar() {
       initial={{ y: -24, opacity: 0 }}
       animate={{ y: 0, opacity: 1 }}
       transition={{ duration: 0.6, ease: "easeOut" }}
-      className="fixed inset-x-0 top-0 z-50 flex justify-center px-4 pt-4"
+      className="fixed inset-x-0 top-0 z-50 flex justify-center px-4 pt-4 lg:px-6 lg:pt-5"
     >
       <div
-        className={`flex w-full max-w-5xl items-center justify-between rounded-full px-4 py-2.5 transition-all duration-300 ${
+        className={`flex w-full max-w-5xl items-center justify-between rounded-full px-4 py-2.5 transition-all duration-300 lg:max-w-6xl lg:px-5 lg:py-3 ${
           scrolled ? "glass shadow-lg shadow-black/[0.03]" : "bg-transparent"
         }`}
       >

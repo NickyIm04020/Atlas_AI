@@ -47,7 +47,7 @@ export function ActivityCard({
       exit={{ opacity: 0, x: 10 }}
       style={style}
       className={cn(
-        "group border-border/60 bg-card flex gap-2 rounded-2xl border p-4",
+        "group border-border/60 bg-card flex gap-2 rounded-2xl border p-4 lg:gap-3 lg:p-5",
         isDragging && "ring-brand/40 shadow-lg ring-2",
         className,
       )}

@@ -47,14 +47,14 @@ export function TripMap({ itinerary }: { itinerary: Itinerary }) {
 
   if (!MAPBOX_TOKEN) {
     return (
-      <div className="text-muted-foreground border-border/60 flex h-80 items-center justify-center rounded-2xl border text-sm">
+      <div className="text-muted-foreground border-border/60 flex h-80 items-center justify-center rounded-2xl border text-sm lg:h-96 xl:h-[28rem]">
         Map unavailable — no Mapbox token configured.
       </div>
     );
   }
 
   return (
-    <div className="border-border/60 h-80 w-full overflow-hidden rounded-2xl border">
+    <div className="border-border/60 h-80 w-full overflow-hidden rounded-2xl border lg:h-96 xl:h-[28rem]">
       <Map
         mapboxAccessToken={MAPBOX_TOKEN}
         initialViewState={{

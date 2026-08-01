@@ -27,7 +27,7 @@ const TripMap = dynamic(
   {
     ssr: false,
     loading: () => (
-      <div className="bg-muted h-80 w-full animate-pulse rounded-2xl" />
+      <div className="bg-muted h-80 w-full animate-pulse rounded-2xl lg:h-96 xl:h-[28rem]" />
     ),
   },
 );
@@ -45,11 +45,11 @@ export default function DashboardPage() {
   if (!hasHydrated || !itinerary) return null;
 
   return (
-    <div className="mx-auto w-full max-w-6xl flex-1 space-y-6 px-6 py-8">
+    <div className="mx-auto w-full max-w-6xl flex-1 space-y-6 px-6 py-8 lg:max-w-7xl lg:space-y-8 lg:px-8 lg:py-10 xl:max-w-[96rem] xl:py-12 2xl:max-w-[108rem]">
       <TripHeader itinerary={itinerary} />
 
-      <div className="grid gap-6 lg:grid-cols-3">
-        <div className="space-y-6 lg:col-span-2">
+      <div className="grid gap-6 lg:grid-cols-3 lg:gap-8 xl:gap-10">
+        <div className="space-y-6 lg:col-span-2 lg:space-y-8">
           <SectionCard title="Itinerary">
             <DayTimeline itinerary={itinerary} />
           </SectionCard>
@@ -67,7 +67,7 @@ export default function DashboardPage() {
           </SectionCard>
         </div>
 
-        <div className="space-y-6">
+        <div className="space-y-6 lg:space-y-8">
           <SectionCard title="Budget">
             <BudgetChart budget={itinerary.budget} />
           </SectionCard>

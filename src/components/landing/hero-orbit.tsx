@@ -14,7 +14,7 @@ export function HeroOrbit() {
   return (
     <div
       aria-hidden
-      className="relative mx-auto flex size-[320px] items-center justify-center sm:size-[420px]"
+      className="relative mx-auto flex size-[280px] items-center justify-center sm:size-[380px] lg:size-[440px] xl:size-[500px] 2xl:size-[560px]"
     >
       {/* ambient glow */}
       <div className="from-brand/40 to-gold/30 absolute size-[70%] rounded-full bg-gradient-to-br blur-[70px]" />
@@ -36,11 +36,11 @@ export function HeroOrbit() {
 
       {/* core */}
       <motion.div
-        className="from-brand to-brand/70 relative z-10 flex size-24 items-center justify-center rounded-full bg-gradient-to-br shadow-[0_0_60px_-10px_var(--brand)] sm:size-28"
+        className="from-brand to-brand/70 relative z-10 flex size-24 items-center justify-center rounded-full bg-gradient-to-br shadow-[0_0_60px_-10px_var(--brand)] sm:size-28 lg:size-32 xl:size-36"
         animate={{ scale: [1, 1.04, 1] }}
         transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
       >
-        <span className="font-display text-brand-foreground text-2xl font-medium sm:text-3xl">
+        <span className="font-display text-brand-foreground text-2xl font-medium sm:text-3xl lg:text-4xl">
           A
         </span>
       </motion.div>
@@ -54,13 +54,13 @@ export function HeroOrbit() {
           transition={{ duration, repeat: Infinity, ease: "linear" }}
           style={{ rotate: angle }}
         >
-          <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-[190%] sm:-translate-y-[210%]">
+          <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-[190%] sm:-translate-y-[210%] lg:-translate-y-[215%]">
             <motion.div
               animate={{ rotate: -360 }}
               transition={{ duration, repeat: Infinity, ease: "linear" }}
-              className="bg-card/90 text-foreground flex size-11 items-center justify-center rounded-2xl border border-white/10 shadow-lg backdrop-blur-md"
+              className="bg-card/90 text-foreground flex size-11 items-center justify-center rounded-2xl border border-white/10 shadow-lg backdrop-blur-md lg:size-12 xl:size-14"
             >
-              <Icon className="size-5" strokeWidth={1.75} />
+              <Icon className="size-5 lg:size-6" strokeWidth={1.75} />
             </motion.div>
           </div>
         </motion.div>

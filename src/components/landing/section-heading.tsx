@@ -20,16 +20,18 @@ export function SectionHeading({
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-80px" }}
       transition={{ duration: 0.6, ease: "easeOut" }}
-      className={cn("mx-auto max-w-2xl text-center", className)}
+      className={cn("mx-auto max-w-2xl text-center lg:max-w-3xl", className)}
     >
-      <span className="text-brand text-xs font-medium tracking-widest uppercase">
+      <span className="text-brand text-xs font-medium tracking-widest uppercase lg:text-sm">
         {eyebrow}
       </span>
-      <h2 className="font-display mt-3 text-3xl font-medium tracking-tight text-balance sm:text-4xl">
+      <h2 className="font-display mt-3 text-3xl font-medium tracking-tight text-balance sm:text-4xl lg:mt-4 lg:text-5xl xl:text-6xl">
         {title}
       </h2>
       {description && (
-        <p className="text-muted-foreground mt-4 text-balance">{description}</p>
+        <p className="text-muted-foreground mt-4 text-balance lg:mt-5 lg:text-lg">
+          {description}
+        </p>
       )}
     </motion.div>
   );

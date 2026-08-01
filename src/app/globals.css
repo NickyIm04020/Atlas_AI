@@ -4,6 +4,15 @@
 
 @custom-variant dark (&:is(.dark *));
 
+/* Breakpoints tuned to real device tiers rather than Tailwind's defaults:
+   sm/md/lg stay stock (640/768/1024 — phone landscape/tablet/laptop), xl and
+   2xl are remapped to 1440/1920 so `xl:`/`2xl:` land on desktop and large
+   desktop monitors instead of the stock 1280/1536. */
+@theme {
+  --breakpoint-xl: 90rem;
+  --breakpoint-2xl: 120rem;
+}
+
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);

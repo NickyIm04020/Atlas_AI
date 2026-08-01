@@ -41,10 +41,10 @@ export function TripHeader({ itinerary }: { itinerary: Itinerary }) {
           <ArrowLeft className="size-4" />
           Home
         </Link>
-        <h1 className="font-display text-3xl font-medium tracking-tight">
+        <h1 className="font-display text-3xl font-medium tracking-tight lg:text-4xl xl:text-5xl">
           {itinerary.destination}
         </h1>
-        <div className="text-muted-foreground mt-1 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm">
+        <div className="text-muted-foreground mt-1 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm lg:mt-2 lg:text-base">
           <span>
             {itinerary.startDate} – {itinerary.endDate}
           </span>
